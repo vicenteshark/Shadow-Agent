@@ -1,0 +1,126 @@
+fonts {
+  name: "default"
+  font: "/builtins/fonts/default.font"
+}
+nodes {
+  position {
+    x: 464.0
+    y: 340.0
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_BOX
+  id: "playB"
+  inherit_alpha: true
+  alpha: 0.33
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  scale {
+    x: 1.5
+    y: 1.5
+    z: 1.5
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "Play"
+  font: "default"
+  id: "play"
+  parent: "playB"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 465.0
+    y: 207.0
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_BOX
+  id: "rankB"
+  inherit_alpha: true
+  alpha: 0.33
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  scale {
+    x: 1.5
+    y: 1.5
+    z: 1.5
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "Rankings\n"
+  ""
+  font: "default"
+  id: "rank"
+  parent: "rankB"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 466.0
+    y: 75.0
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_BOX
+  id: "exitB"
+  inherit_alpha: true
+  alpha: 0.33
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  scale {
+    x: 1.5
+    y: 1.5
+    z: 1.5
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "Exit\n"
+  ""
+  font: "default"
+  id: "exit"
+  parent: "exitB"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 480.0
+    y: 489.0
+  }
+  scale {
+    x: 3.0
+    y: 3.0
+    z: 3.0
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "Shadow Agent\n"
+  "\n"
+  ""
+  font: "default"
+  id: "title"
+  inherit_alpha: true
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT

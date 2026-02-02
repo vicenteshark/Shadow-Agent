@@ -1,0 +1,22 @@
+images {
+  image: "/main/assets/background.png"
+}
+images {
+  image: "/main/assets/Inimigo Top Down.png"
+}
+images {
+  image: "/main/assets/Orb Top Down.png"
+}
+images {
+  image: "/main/assets/Player Top Down.png"
+}
+images {
+  image: "/main/assets/table.png"
+}
+images {
+  image: "/main/assets/wall.png"
+}
+images {
+  image: "/main/assets/Exit Top Down.png"
+}
+extrude_borders: 2

@@ -1,0 +1,165 @@
+name: "game"
+instances {
+  id: "Enemy"
+  prototype: "/main/enemy/Enemy.go"
+  position {
+    x: 887.0
+    y: 572.0
+  }
+}
+instances {
+  id: "Player"
+  prototype: "/main/player/Player.go"
+  position {
+    x: 80.0
+    y: 570.0
+  }
+}
+instances {
+  id: "Orb"
+  prototype: "/main/maps/Orb.go"
+  position {
+    x: 656.1039
+    y: 82.677345
+  }
+}
+instances {
+  id: "Wall"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: 242.54341
+    y: 717.27295
+  }
+  rotation {
+    z: -0.703762
+    w: 0.7104358
+  }
+}
+instances {
+  id: "Wall1"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: 722.5434
+    y: 717.27295
+  }
+  rotation {
+    z: -0.703762
+    w: 0.7104358
+  }
+}
+instances {
+  id: "Wall2"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: 1029.5435
+    y: 542.27295
+  }
+  rotation {
+    z: -0.0048640943
+    w: 0.99998814
+  }
+}
+instances {
+  id: "Wall3"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: 1023.5434
+    y: 66.27293
+  }
+  rotation {
+    z: -0.0048640943
+    w: 0.99998814
+  }
+  scale3 {
+    y: 0.975441
+  }
+}
+instances {
+  id: "Wall4"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: 722.5434
+    y: -63.727077
+  }
+  rotation {
+    z: -0.703762
+    w: 0.7104358
+  }
+}
+instances {
+  id: "Wall5"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: 240.54341
+    y: -63.727077
+  }
+  rotation {
+    z: -0.7128689
+    w: 0.7012973
+  }
+}
+instances {
+  id: "Wall6"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: -62.456593
+    y: 542.27295
+  }
+  rotation {
+    z: -0.0048640943
+    w: 0.99998814
+  }
+}
+instances {
+  id: "Wall7"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: -62.456593
+    y: 66.27293
+  }
+  rotation {
+    z: -0.0048640943
+    w: 0.99998814
+  }
+}
+instances {
+  id: "Wall8"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: 230.13634
+    y: 409.9898
+  }
+}
+instances {
+  id: "Wall9"
+  prototype: "/main/maps/Wall.go"
+  position {
+    x: 507.3851
+    y: 241.4652
+  }
+}
+instances {
+  id: "Table"
+  prototype: "/main/maps/Table.go"
+  position {
+    x: 805.8056
+    y: 306.33832
+  }
+  rotation {
+    z: -0.7036271
+    w: 0.7105694
+  }
+}
+instances {
+  id: "Exit"
+  prototype: "/main/maps/Exit.go"
+  position {
+    x: 896.9232
+    y: 96.646225
+  }
+  rotation {
+    z: -0.7009003
+    w: 0.7132592
+  }
+}
+scale_along_z: 0

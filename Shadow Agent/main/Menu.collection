@@ -3,8 +3,8 @@ instances {
   id: "Menu"
   prototype: "/main/gui/Menu.go"
   position {
-    x: 1.2811797
-    y: 0.92183787
+    x: -1.71882
+    y: 0.921838
   }
 }
 scale_along_z: 0

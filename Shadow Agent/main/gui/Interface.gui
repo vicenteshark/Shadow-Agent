@@ -1,6 +1,11 @@
+script: "/main/gui/interface.gui_script"
 fonts {
   name: "default"
   font: "/builtins/fonts/default.font"
+}
+textures {
+  name: "Atlas"
+  texture: "/main/Atlas.atlas"
 }
 nodes {
   position {
@@ -40,6 +45,53 @@ nodes {
   text: "<text>"
   font: "default"
   id: "points"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 873.0
+    y: 49.0
+  }
+  scale {
+    x: 0.470262
+    y: 0.982211
+  }
+  type: TYPE_BOX
+  texture: "Atlas/Disfarce"
+  id: "clothingB"
+  inherit_alpha: true
+  alpha: 0.0
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  position {
+    x: 773.0
+    y: 49.0
+  }
+  scale {
+    x: 0.532114
+    y: 0.996655
+  }
+  type: TYPE_BOX
+  texture: "Atlas/Key"
+  id: "key"
+  inherit_alpha: true
+  alpha: 0.0
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  position {
+    x: 820.0
+    y: 148.0
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "j          k"
+  font: "default"
+  id: "jk"
   inherit_alpha: true
 }
 material: "/builtins/materials/gui.material"

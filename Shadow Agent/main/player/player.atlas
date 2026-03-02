@@ -1,0 +1,23 @@
+animations {
+  id: "Moving"
+  images {
+    image: "/main/assets/Player Top Down(2).png.png"
+  }
+  images {
+    image: "/main/assets/Player Top Down(3).png.png"
+  }
+  images {
+    image: "/main/assets/Player Top Down(4).png.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 8
+}
+animations {
+  id: "Idle"
+  images {
+    image: "/main/assets/Player Top Down(1).png.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 0
+}
+extrude_borders: 2

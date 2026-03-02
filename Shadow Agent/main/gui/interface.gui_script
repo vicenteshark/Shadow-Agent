@@ -1,3 +1,5 @@
+usedC = false
+
 function on_message(self, message_id, message)
 	if message_id == hash("atualizar_pontos") then
 		gui.set_text(gui.get_node("points"), "Points: " .. message.valor)
@@ -8,5 +10,41 @@ function on_message(self, message_id, message)
 			texto_final = texto_final .. estado .. " " .. m.texto .. "\n"
 		end
 		gui.set_text(gui.get_node("missoes"), texto_final)
+	elseif message_id == hash("flash_alerta") then
+		flash_alerta()
+	elseif message_id == hash("ganhou") then
+		win()
+	elseif message_id == hash("clothes") then
+		clothes()
+	elseif message_id == hash("use_clothes") then
+		useclothes()
+	end
+end
+
+function clothes()
+	local node = gui.get_node("clothing")
+	gui.set_alpha(node,1)
+end
+
+function useclothes()
+	local node = gui.get_node("clothing")
+	gui.set_alpha(node, 0)
+	if not usedC then
+		print("Disfarce usado")
+		usedC = true
+	end
+end
+
+function key()
+	local node = gui.get_node("key")
+	gui.set_alpha(node, 1)
+end
+
+function key()
+	local node = gui.get_node("key")
+	gui.set_alpha(node, 0)
+	if not usedC then
+		print("Chave apanhada")
+		usedC = true
 	end
 end

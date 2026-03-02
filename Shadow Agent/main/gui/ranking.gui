@@ -1,0 +1,120 @@
+fonts {
+  name: "always_on_top"
+  font: "/builtins/fonts/debug/always_on_top.font"
+}
+fonts {
+  name: "default"
+  font: "/builtins/fonts/default.font"
+}
+nodes {
+  position {
+    x: 444.0
+    y: 481.0
+  }
+  scale {
+    x: 1.176213
+    y: 1.269805
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "Ranking\n"
+  ""
+  font: "default"
+  id: "text"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 444.0
+    y: 305.0
+  }
+  scale {
+    y: 0.75
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "<text>"
+  font: "default"
+  id: "text1"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 444.0
+    y: 80.0
+  }
+  scale {
+    y: 0.75
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "<text>"
+  font: "default"
+  id: "text2"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 444.0
+    y: 155.0
+  }
+  scale {
+    y: 0.75
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "<text>"
+  font: "default"
+  id: "text3"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 444.0
+    y: 230.0
+  }
+  scale {
+    y: 0.75
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "<text>"
+  font: "default"
+  id: "text4"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 444.0
+    y: 380.0
+  }
+  scale {
+    y: 0.75
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "<text>"
+  font: "default"
+  id: "text5"
+  inherit_alpha: true
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT

@@ -1,0 +1,30 @@
+local ranking_file = sys.get_save_file("ShadowAgent", "ranking")
+
+local function carregar_ranking()
+	local ok, dados = pcall(sys. load, ranking_file)
+	if not ok or type(dados) ~= "table" then dados = {} end
+	if type(dados.scores) ~= "table" then dados.scores = {} end
+	return dados
+end
+
+local function imprimir_ranking()
+	local dados = carregar_ranking()
+	for i, entry in ipairs(dados.scores) do
+		local texto = i .. ". " .. entry.nome .. " - " .. entry.pontos
+		if i == 1 then gui.set_texy(node1, texto)
+		elseif i == 1 then gui.set_texy(node2, texto)
+		elseif i == 1 then gui.set_texy(node3, texto)
+		elseif i == 1 then gui.set_texy(node4, texto)
+		elseif i == 1 then gui.set_texy(node5, texto)
+		end
+	end
+end
+
+function init(self)
+	node1 = gui.get_node("text1")
+	node2 = gui.get_node("text2")
+	node3 = gui.get_node("text3")
+	node4 = gui.get_node("text4")
+	node5 = gui.get_node("text5")
+	imprimir_ranking()
+end

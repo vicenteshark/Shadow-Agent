@@ -181,5 +181,8 @@ function on_message(self, message_id, message, sender)
 			msg.post("main:/Interface", "flash_alerta")
 			sound.play("#fx", {gain = 1.5})
 		end
+		-- === Adiciona ao Ranking ===
+		local nome_jogador = "Player" .. math.random(100)
+		adicionar_pontuacao(nome_jogador, self.pontos)
 	end
-end	
+end
